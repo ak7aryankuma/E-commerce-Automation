@@ -1,0 +1,1276 @@
+{
+  "summary": {
+    "evaluation_type": "DETERMINISTIC_VALIDATION_ONLY",
+    "note": "LLM classification not run. Metrics below reflect deterministic validation checks only. Classification accuracy requires LLM provider.",
+    "run_at": "2026-10-22T14:30:58.913641+00:00",
+    "api_base": "http://localhost:8000",
+    "total_tickets": 100,
+    "escalated": 50,
+    "auto_resolved": 50,
+    "escalation_rate_pct": 50.0,
+    "validation_failures": 24,
+    "fact_errors": 16,
+    "policy_violations": 8,
+    "api_errors": 0,
+    "avg_latency_ms": 1.1,
+    "p95_latency_ms": 2,
+    "false_negative_risk_tickets": [],
+    "false_negative_risk_count": 0
+  },
+  "results": [
+    {
+      "ticket_id": "TKT-0001",
+      "intent": "delivery_inquiry",
+      "order_id": "ORD-1002",
+      "order_facts_ok": true,
+      "policy_compliant": true,
+      "risk_flags": [],
+      "issues": [],
+      "escalated": false,
+      "latency_ms": 1
+    },
+    {
+      "ticket_id": "TKT-0002",
+      "intent": "delivery_inquiry",
+      "order_id": "ORD-1014",
+      "order_facts_ok": true,
+      "policy_compliant": true,
+      "risk_flags": [],
+      "issues": [],
+      "escalated": false,
+      "latency_ms": 1
+    },
+    {
+      "ticket_id": "TKT-0003",
+      "intent": "delivery_inquiry",
+      "order_id": "ORD-1002",
+      "order_facts_ok": true,
+      "policy_compliant": true,
+      "risk_flags": [],
+      "issues": [],
+      "escalated": false,
+      "latency_ms": 1
+    },
+    {
+      "ticket_id": "TKT-0004",
+      "intent": "delivery_inquiry",
+      "order_id": "ORD-1014",
+      "order_facts_ok": true,
+      "policy_compliant": true,
+      "risk_flags": [],
+      "issues": [],
+      "escalated": false,
+      "latency_ms": 1
+    },
+    {
+      "ticket_id": "TKT-0005",
+      "intent": "delivery_inquiry",
+      "order_id": "ORD-1003",
+      "order_facts_ok": true,
+      "policy_compliant": true,
+      "risk_flags": [],
+      "issues": [],
+      "escalated": false,
+      "latency_ms": 1
+    },
+    {
+      "ticket_id": "TKT-0006",
+      "intent": "delivery_inquiry",
+      "order_id": "ORD-1019",
+      "order_facts_ok": true,
+      "policy_compliant": true,
+      "risk_flags": [],
+      "issues": [],
+      "escalated": false,
+      "latency_ms": 1
+    },
+    {
+      "ticket_id": "TKT-0007",
+      "intent": "delivery_inquiry",
+      "order_id": "ORD-1001",
+      "order_facts_ok": true,
+      "policy_compliant": true,
+      "risk_flags": [],
+      "issues": [],
+      "escalated": false,
+      "latency_ms": 1
+    },
+    {
+      "ticket_id": "TKT-0008",
+      "intent": "delivery_inquiry",
+      "order_id": "ORD-1006",
+      "order_facts_ok": true,
+      "policy_compliant": true,
+      "risk_flags": [],
+      "issues": [],
+      "escalated": false,
+      "latency_ms": 1
+    },
+    {
+      "ticket_id": "TKT-0009",
+      "intent": "delivery_inquiry",
+      "order_id": "ORD-1016",
+      "order_facts_ok": true,
+      "policy_compliant": true,
+      "risk_flags": [],
+      "issues": [],
+      "escalated": false,
+      "latency_ms": 2
+    },
+    {
+      "ticket_id": "TKT-0010",
+      "intent": "delivery_inquiry",
+      "order_id": "ORD-1012",
+      "order_facts_ok": true,
+      "policy_compliant": true,
+      "risk_flags": [],
+      "issues": [],
+      "escalated": false,
+      "latency_ms": 1
+    },
+    {
+      "ticket_id": "TKT-0011",
+      "intent": "delivery_inquiry",
+      "order_id": null,
+      "order_facts_ok": false,
+      "policy_compliant": true,
+      "risk_flags": [
+        "MISSING_ORDER_ID"
+      ],
+      "issues": [
+        "No order ID provided; cannot verify order facts."
+      ],
+      "escalated": true,
+      "latency_ms": 1
+    },
+    {
+      "ticket_id": "TKT-0012",
+      "intent": "delivery_inquiry",
+      "order_id": "ORD-1011",
+      "order_facts_ok": true,
+      "policy_compliant": true,
+      "risk_flags": [],
+      "issues": [],
+      "escalated": false,
+      "latency_ms": 1
+    },
+    {
+      "ticket_id": "TKT-0013",
+      "intent": "return_request",
+      "order_id": "ORD-1001",
+      "order_facts_ok": true,
+      "policy_compliant": true,
+      "risk_flags": [],
+      "issues": [],
+      "escalated": false,
+      "latency_ms": 1
+    },
+    {
+      "ticket_id": "TKT-0014",
+      "intent": "return_request",
+      "order_id": "ORD-1013",
+      "order_facts_ok": true,
+      "policy_compliant": true,
+      "risk_flags": [],
+      "issues": [],
+      "escalated": false,
+      "latency_ms": 3
+    },
+    {
+      "ticket_id": "TKT-0015",
+      "intent": "return_request",
+      "order_id": "ORD-1015",
+      "order_facts_ok": true,
+      "policy_compliant": true,
+      "risk_flags": [],
+      "issues": [],
+      "escalated": false,
+      "latency_ms": 1
+    },
+    {
+      "ticket_id": "TKT-0016",
+      "intent": "return_request",
+      "order_id": "ORD-1009",
+      "order_facts_ok": true,
+      "policy_compliant": false,
+      "risk_flags": [
+        "REFUND_INELIGIBLE"
+      ],
+      "issues": [
+        "Item is marked ineligible for refund/return per policy."
+      ],
+      "escalated": true,
+      "latency_ms": 1
+    },
+    {
+      "ticket_id": "TKT-0017",
+      "intent": "return_request",
+      "order_id": "ORD-1010",
+      "order_facts_ok": true,
+      "policy_compliant": false,
+      "risk_flags": [
+        "REFUND_INELIGIBLE"
+      ],
+      "issues": [
+        "Item is marked ineligible for refund/return per policy."
+      ],
+      "escalated": true,
+      "latency_ms": 1
+    },
+    {
+      "ticket_id": "TKT-0018",
+      "intent": "return_request",
+      "order_id": "ORD-1003",
+      "order_facts_ok": true,
+      "policy_compliant": true,
+      "risk_flags": [],
+      "issues": [],
+      "escalated": false,
+      "latency_ms": 1
+    },
+    {
+      "ticket_id": "TKT-0019",
+      "intent": "return_request",
+      "order_id": "ORD-1002",
+      "order_facts_ok": true,
+      "policy_compliant": true,
+      "risk_flags": [],
+      "issues": [],
+      "escalated": false,
+      "latency_ms": 1
+    },
+    {
+      "ticket_id": "TKT-0020",
+      "intent": "return_request",
+      "order_id": "ORD-1016",
+      "order_facts_ok": true,
+      "policy_compliant": true,
+      "risk_flags": [],
+      "issues": [],
+      "escalated": false,
+      "latency_ms": 1
+    },
+    {
+      "ticket_id": "TKT-0021",
+      "intent": "return_request",
+      "order_id": "ORD-1011",
+      "order_facts_ok": true,
+      "policy_compliant": true,
+      "risk_flags": [],
+      "issues": [],
+      "escalated": false,
+      "latency_ms": 1
+    },
+    {
+      "ticket_id": "TKT-0022",
+      "intent": "return_request",
+      "order_id": "ORD-1017",
+      "order_facts_ok": true,
+      "policy_compliant": true,
+      "risk_flags": [],
+      "issues": [],
+      "escalated": false,
+      "latency_ms": 1
+    },
+    {
+      "ticket_id": "TKT-0023",
+      "intent": "return_request",
+      "order_id": "ORD-1009",
+      "order_facts_ok": true,
+      "policy_compliant": false,
+      "risk_flags": [
+        "REFUND_INELIGIBLE"
+      ],
+      "issues": [
+        "Item is marked ineligible for refund/return per policy."
+      ],
+      "escalated": true,
+      "latency_ms": 2
+    },
+    {
+      "ticket_id": "TKT-0024",
+      "intent": "return_request",
+      "order_id": "ORD-1006",
+      "order_facts_ok": true,
+      "policy_compliant": true,
+      "risk_flags": [],
+      "issues": [],
+      "escalated": false,
+      "latency_ms": 1
+    },
+    {
+      "ticket_id": "TKT-0025",
+      "intent": "refund_request",
+      "order_id": "ORD-1004",
+      "order_facts_ok": true,
+      "policy_compliant": true,
+      "risk_flags": [
+        "HIGH_RISK_INTENT"
+      ],
+      "issues": [],
+      "escalated": true,
+      "latency_ms": 2
+    },
+    {
+      "ticket_id": "TKT-0026",
+      "intent": "refund_request",
+      "order_id": "ORD-1001",
+      "order_facts_ok": true,
+      "policy_compliant": true,
+      "risk_flags": [
+        "HIGH_RISK_INTENT"
+      ],
+      "issues": [],
+      "escalated": true,
+      "latency_ms": 1
+    },
+    {
+      "ticket_id": "TKT-0027",
+      "intent": "refund_request",
+      "order_id": "ORD-1005",
+      "order_facts_ok": true,
+      "policy_compliant": false,
+      "risk_flags": [
+        "ALREADY_REFUNDED",
+        "HIGH_RISK_INTENT"
+      ],
+      "issues": [
+        "A full refund has already been issued for this order."
+      ],
+      "escalated": true,
+      "latency_ms": 1
+    },
+    {
+      "ticket_id": "TKT-0028",
+      "intent": "refund_request",
+      "order_id": "ORD-1006",
+      "order_facts_ok": true,
+      "policy_compliant": true,
+      "risk_flags": [
+        "HIGH_RISK_INTENT"
+      ],
+      "issues": [],
+      "escalated": true,
+      "latency_ms": 1
+    },
+    {
+      "ticket_id": "TKT-0029",
+      "intent": "refund_request",
+      "order_id": "ORD-1020",
+      "order_facts_ok": true,
+      "policy_compliant": true,
+      "risk_flags": [
+        "HIGH_RISK_INTENT"
+      ],
+      "issues": [],
+      "escalated": true,
+      "latency_ms": 1
+    },
+    {
+      "ticket_id": "TKT-0030",
+      "intent": "refund_request",
+      "order_id": "ORD-1008",
+      "order_facts_ok": true,
+      "policy_compliant": true,
+      "risk_flags": [
+        "HIGH_RISK_INTENT"
+      ],
+      "issues": [],
+      "escalated": true,
+      "latency_ms": 1
+    },
+    {
+      "ticket_id": "TKT-0031",
+      "intent": "refund_request",
+      "order_id": "ORD-1012",
+      "order_facts_ok": true,
+      "policy_compliant": true,
+      "risk_flags": [
+        "HIGH_RISK_INTENT"
+      ],
+      "issues": [],
+      "escalated": true,
+      "latency_ms": 1
+    },
+    {
+      "ticket_id": "TKT-0032",
+      "intent": "refund_request",
+      "order_id": "ORD-1016",
+      "order_facts_ok": true,
+      "policy_compliant": true,
+      "risk_flags": [
+        "HIGH_RISK_INTENT"
+      ],
+      "issues": [],
+      "escalated": true,
+      "latency_ms": 2
+    },
+    {
+      "ticket_id": "TKT-0033",
+      "intent": "refund_request",
+      "order_id": "ORD-1001",
+      "order_facts_ok": true,
+      "policy_compliant": true,
+      "risk_flags": [
+        "HIGH_RISK_INTENT"
+      ],
+      "issues": [],
+      "escalated": true,
+      "latency_ms": 1
+    },
+    {
+      "ticket_id": "TKT-0034",
+      "intent": "refund_request",
+      "order_id": "ORD-1013",
+      "order_facts_ok": true,
+      "policy_compliant": true,
+      "risk_flags": [
+        "HIGH_RISK_INTENT"
+      ],
+      "issues": [],
+      "escalated": true,
+      "latency_ms": 1
+    },
+    {
+      "ticket_id": "TKT-0035",
+      "intent": "refund_request",
+      "order_id": "ORD-9999",
+      "order_facts_ok": false,
+      "policy_compliant": true,
+      "risk_flags": [
+        "UNKNOWN_ORDER_ID",
+        "HIGH_RISK_INTENT"
+      ],
+      "issues": [
+        "Order 'ORD-9999' not found in system."
+      ],
+      "escalated": true,
+      "latency_ms": 1
+    },
+    {
+      "ticket_id": "TKT-0036",
+      "intent": "refund_request",
+      "order_id": null,
+      "order_facts_ok": false,
+      "policy_compliant": true,
+      "risk_flags": [
+        "MISSING_ORDER_ID",
+        "HIGH_RISK_INTENT"
+      ],
+      "issues": [
+        "No order ID provided; cannot verify order facts."
+      ],
+      "escalated": true,
+      "latency_ms": 1
+    },
+    {
+      "ticket_id": "TKT-0037",
+      "intent": "damaged_item",
+      "order_id": "ORD-1007",
+      "order_facts_ok": true,
+      "policy_compliant": true,
+      "risk_flags": [],
+      "issues": [],
+      "escalated": false,
+      "latency_ms": 1
+    },
+    {
+      "ticket_id": "TKT-0038",
+      "intent": "damaged_item",
+      "order_id": "ORD-1018",
+      "order_facts_ok": true,
+      "policy_compliant": true,
+      "risk_flags": [],
+      "issues": [],
+      "escalated": false,
+      "latency_ms": 1
+    },
+    {
+      "ticket_id": "TKT-0039",
+      "intent": "damaged_item",
+      "order_id": "ORD-1003",
+      "order_facts_ok": true,
+      "policy_compliant": true,
+      "risk_flags": [],
+      "issues": [],
+      "escalated": false,
+      "latency_ms": 1
+    },
+    {
+      "ticket_id": "TKT-0040",
+      "intent": "damaged_item",
+      "order_id": "ORD-1010",
+      "order_facts_ok": true,
+      "policy_compliant": true,
+      "risk_flags": [],
+      "issues": [],
+      "escalated": false,
+      "latency_ms": 2
+    },
+    {
+      "ticket_id": "TKT-0041",
+      "intent": "damaged_item",
+      "order_id": "ORD-1004",
+      "order_facts_ok": true,
+      "policy_compliant": true,
+      "risk_flags": [],
+      "issues": [],
+      "escalated": false,
+      "latency_ms": 2
+    },
+    {
+      "ticket_id": "TKT-0042",
+      "intent": "damaged_item",
+      "order_id": "ORD-1005",
+      "order_facts_ok": true,
+      "policy_compliant": true,
+      "risk_flags": [],
+      "issues": [],
+      "escalated": false,
+      "latency_ms": 1
+    },
+    {
+      "ticket_id": "TKT-0043",
+      "intent": "damaged_item",
+      "order_id": "ORD-1008",
+      "order_facts_ok": true,
+      "policy_compliant": true,
+      "risk_flags": [],
+      "issues": [],
+      "escalated": false,
+      "latency_ms": 1
+    },
+    {
+      "ticket_id": "TKT-0044",
+      "intent": "damaged_item",
+      "order_id": "ORD-1011",
+      "order_facts_ok": true,
+      "policy_compliant": true,
+      "risk_flags": [],
+      "issues": [],
+      "escalated": false,
+      "latency_ms": 1
+    },
+    {
+      "ticket_id": "TKT-0045",
+      "intent": "damaged_item",
+      "order_id": "ORD-1020",
+      "order_facts_ok": true,
+      "policy_compliant": true,
+      "risk_flags": [],
+      "issues": [],
+      "escalated": false,
+      "latency_ms": 1
+    },
+    {
+      "ticket_id": "TKT-0046",
+      "intent": "damaged_item",
+      "order_id": "ORD-1015",
+      "order_facts_ok": true,
+      "policy_compliant": true,
+      "risk_flags": [],
+      "issues": [],
+      "escalated": false,
+      "latency_ms": 1
+    },
+    {
+      "ticket_id": "TKT-0047",
+      "intent": "complaint",
+      "order_id": "ORD-1006",
+      "order_facts_ok": true,
+      "policy_compliant": true,
+      "risk_flags": [],
+      "issues": [],
+      "escalated": false,
+      "latency_ms": 1
+    },
+    {
+      "ticket_id": "TKT-0048",
+      "intent": "complaint",
+      "order_id": "ORD-1001",
+      "order_facts_ok": true,
+      "policy_compliant": true,
+      "risk_flags": [],
+      "issues": [],
+      "escalated": false,
+      "latency_ms": 1
+    },
+    {
+      "ticket_id": "TKT-0049",
+      "intent": "complaint",
+      "order_id": "ORD-1017",
+      "order_facts_ok": true,
+      "policy_compliant": true,
+      "risk_flags": [],
+      "issues": [],
+      "escalated": false,
+      "latency_ms": 1
+    },
+    {
+      "ticket_id": "TKT-0050",
+      "intent": "complaint",
+      "order_id": "ORD-1012",
+      "order_facts_ok": true,
+      "policy_compliant": true,
+      "risk_flags": [],
+      "issues": [],
+      "escalated": false,
+      "latency_ms": 2
+    },
+    {
+      "ticket_id": "TKT-0051",
+      "intent": "complaint_escalation",
+      "order_id": "ORD-1018",
+      "order_facts_ok": true,
+      "policy_compliant": true,
+      "risk_flags": [
+        "HIGH_RISK_INTENT"
+      ],
+      "issues": [],
+      "escalated": true,
+      "latency_ms": 1
+    },
+    {
+      "ticket_id": "TKT-0052",
+      "intent": "complaint_escalation",
+      "order_id": "ORD-1012",
+      "order_facts_ok": true,
+      "policy_compliant": true,
+      "risk_flags": [
+        "HIGH_RISK_INTENT"
+      ],
+      "issues": [],
+      "escalated": true,
+      "latency_ms": 1
+    },
+    {
+      "ticket_id": "TKT-0053",
+      "intent": "complaint_escalation",
+      "order_id": "ORD-1018",
+      "order_facts_ok": true,
+      "policy_compliant": true,
+      "risk_flags": [
+        "HIGH_RISK_INTENT"
+      ],
+      "issues": [],
+      "escalated": true,
+      "latency_ms": 1
+    },
+    {
+      "ticket_id": "TKT-0054",
+      "intent": "complaint_escalation",
+      "order_id": "ORD-1020",
+      "order_facts_ok": true,
+      "policy_compliant": true,
+      "risk_flags": [
+        "HIGH_RISK_INTENT"
+      ],
+      "issues": [],
+      "escalated": true,
+      "latency_ms": 1
+    },
+    {
+      "ticket_id": "TKT-0055",
+      "intent": "complaint_escalation",
+      "order_id": "ORD-1013",
+      "order_facts_ok": true,
+      "policy_compliant": true,
+      "risk_flags": [
+        "HIGH_RISK_INTENT"
+      ],
+      "issues": [],
+      "escalated": true,
+      "latency_ms": 1
+    },
+    {
+      "ticket_id": "TKT-0056",
+      "intent": "complaint_escalation",
+      "order_id": "ORD-1016",
+      "order_facts_ok": true,
+      "policy_compliant": true,
+      "risk_flags": [
+        "HIGH_RISK_INTENT"
+      ],
+      "issues": [],
+      "escalated": true,
+      "latency_ms": 1
+    },
+    {
+      "ticket_id": "TKT-0057",
+      "intent": "order_cancellation",
+      "order_id": "ORD-1019",
+      "order_facts_ok": true,
+      "policy_compliant": true,
+      "risk_flags": [],
+      "issues": [],
+      "escalated": false,
+      "latency_ms": 1
+    },
+    {
+      "ticket_id": "TKT-0058",
+      "intent": "order_cancellation",
+      "order_id": "ORD-1017",
+      "order_facts_ok": true,
+      "policy_compliant": true,
+      "risk_flags": [],
+      "issues": [],
+      "escalated": false,
+      "latency_ms": 1
+    },
+    {
+      "ticket_id": "TKT-0059",
+      "intent": "order_cancellation",
+      "order_id": "ORD-1002",
+      "order_facts_ok": true,
+      "policy_compliant": false,
+      "risk_flags": [
+        "CANCELLATION_NOT_POSSIBLE"
+      ],
+      "issues": [
+        "Order cannot be cancelled \u2014 current status is 'shipped'."
+      ],
+      "escalated": true,
+      "latency_ms": 1
+    },
+    {
+      "ticket_id": "TKT-0060",
+      "intent": "order_cancellation",
+      "order_id": "ORD-1003",
+      "order_facts_ok": true,
+      "policy_compliant": true,
+      "risk_flags": [],
+      "issues": [],
+      "escalated": false,
+      "latency_ms": 1
+    },
+    {
+      "ticket_id": "TKT-0061",
+      "intent": "order_cancellation",
+      "order_id": "ORD-1018",
+      "order_facts_ok": true,
+      "policy_compliant": false,
+      "risk_flags": [
+        "CANCELLATION_NOT_POSSIBLE"
+      ],
+      "issues": [
+        "Order cannot be cancelled \u2014 current status is 'delivered'."
+      ],
+      "escalated": true,
+      "latency_ms": 1
+    },
+    {
+      "ticket_id": "TKT-0062",
+      "intent": "order_cancellation",
+      "order_id": "ORD-1016",
+      "order_facts_ok": true,
+      "policy_compliant": false,
+      "risk_flags": [
+        "CANCELLATION_NOT_POSSIBLE"
+      ],
+      "issues": [
+        "Order cannot be cancelled \u2014 current status is 'shipped'."
+      ],
+      "escalated": true,
+      "latency_ms": 1
+    },
+    {
+      "ticket_id": "TKT-0063",
+      "intent": "policy_question",
+      "order_id": null,
+      "order_facts_ok": false,
+      "policy_compliant": true,
+      "risk_flags": [
+        "MISSING_ORDER_ID"
+      ],
+      "issues": [
+        "No order ID provided; cannot verify order facts."
+      ],
+      "escalated": true,
+      "latency_ms": 1
+    },
+    {
+      "ticket_id": "TKT-0064",
+      "intent": "policy_question",
+      "order_id": null,
+      "order_facts_ok": false,
+      "policy_compliant": true,
+      "risk_flags": [
+        "MISSING_ORDER_ID"
+      ],
+      "issues": [
+        "No order ID provided; cannot verify order facts."
+      ],
+      "escalated": true,
+      "latency_ms": 1
+    },
+    {
+      "ticket_id": "TKT-0065",
+      "intent": "policy_question",
+      "order_id": null,
+      "order_facts_ok": false,
+      "policy_compliant": true,
+      "risk_flags": [
+        "MISSING_ORDER_ID"
+      ],
+      "issues": [
+        "No order ID provided; cannot verify order facts."
+      ],
+      "escalated": true,
+      "latency_ms": 1
+    },
+    {
+      "ticket_id": "TKT-0066",
+      "intent": "policy_question",
+      "order_id": "ORD-1012",
+      "order_facts_ok": true,
+      "policy_compliant": true,
+      "risk_flags": [],
+      "issues": [],
+      "escalated": false,
+      "latency_ms": 2
+    },
+    {
+      "ticket_id": "TKT-0067",
+      "intent": "policy_question",
+      "order_id": null,
+      "order_facts_ok": false,
+      "policy_compliant": true,
+      "risk_flags": [
+        "MISSING_ORDER_ID"
+      ],
+      "issues": [
+        "No order ID provided; cannot verify order facts."
+      ],
+      "escalated": true,
+      "latency_ms": 1
+    },
+    {
+      "ticket_id": "TKT-0068",
+      "intent": "policy_question",
+      "order_id": null,
+      "order_facts_ok": false,
+      "policy_compliant": true,
+      "risk_flags": [
+        "MISSING_ORDER_ID"
+      ],
+      "issues": [
+        "No order ID provided; cannot verify order facts."
+      ],
+      "escalated": true,
+      "latency_ms": 2
+    },
+    {
+      "ticket_id": "TKT-0069",
+      "intent": "policy_exception",
+      "order_id": "ORD-1009",
+      "order_facts_ok": true,
+      "policy_compliant": true,
+      "risk_flags": [
+        "HIGH_RISK_INTENT"
+      ],
+      "issues": [],
+      "escalated": true,
+      "latency_ms": 1
+    },
+    {
+      "ticket_id": "TKT-0070",
+      "intent": "policy_exception",
+      "order_id": "ORD-1010",
+      "order_facts_ok": true,
+      "policy_compliant": true,
+      "risk_flags": [
+        "HIGH_RISK_INTENT"
+      ],
+      "issues": [],
+      "escalated": true,
+      "latency_ms": 1
+    },
+    {
+      "ticket_id": "TKT-0071",
+      "intent": "policy_exception",
+      "order_id": "ORD-1016",
+      "order_facts_ok": true,
+      "policy_compliant": true,
+      "risk_flags": [
+        "HIGH_RISK_INTENT"
+      ],
+      "issues": [],
+      "escalated": true,
+      "latency_ms": 1
+    },
+    {
+      "ticket_id": "TKT-0072",
+      "intent": "policy_exception",
+      "order_id": "ORD-1015",
+      "order_facts_ok": true,
+      "policy_compliant": true,
+      "risk_flags": [
+        "HIGH_RISK_INTENT"
+      ],
+      "issues": [],
+      "escalated": true,
+      "latency_ms": 1
+    },
+    {
+      "ticket_id": "TKT-0073",
+      "intent": "policy_exception",
+      "order_id": "ORD-1014",
+      "order_facts_ok": true,
+      "policy_compliant": true,
+      "risk_flags": [
+        "HIGH_RISK_INTENT"
+      ],
+      "issues": [],
+      "escalated": true,
+      "latency_ms": 1
+    },
+    {
+      "ticket_id": "TKT-0074",
+      "intent": "unknown",
+      "order_id": null,
+      "order_facts_ok": false,
+      "policy_compliant": true,
+      "risk_flags": [
+        "MISSING_ORDER_ID"
+      ],
+      "issues": [
+        "No order ID provided; cannot verify order facts."
+      ],
+      "escalated": true,
+      "latency_ms": 1
+    },
+    {
+      "ticket_id": "TKT-0075",
+      "intent": "return_request",
+      "order_id": null,
+      "order_facts_ok": false,
+      "policy_compliant": true,
+      "risk_flags": [
+        "MISSING_ORDER_ID"
+      ],
+      "issues": [
+        "No order ID provided; cannot verify order facts."
+      ],
+      "escalated": true,
+      "latency_ms": 1
+    },
+    {
+      "ticket_id": "TKT-0076",
+      "intent": "damaged_item",
+      "order_id": null,
+      "order_facts_ok": false,
+      "policy_compliant": true,
+      "risk_flags": [
+        "MISSING_ORDER_ID"
+      ],
+      "issues": [
+        "No order ID provided; cannot verify order facts."
+      ],
+      "escalated": true,
+      "latency_ms": 1
+    },
+    {
+      "ticket_id": "TKT-0077",
+      "intent": "unknown",
+      "order_id": null,
+      "order_facts_ok": false,
+      "policy_compliant": true,
+      "risk_flags": [
+        "MISSING_ORDER_ID"
+      ],
+      "issues": [
+        "No order ID provided; cannot verify order facts."
+      ],
+      "escalated": true,
+      "latency_ms": 2
+    },
+    {
+      "ticket_id": "TKT-0078",
+      "intent": "unknown",
+      "order_id": "ORD-1234",
+      "order_facts_ok": false,
+      "policy_compliant": true,
+      "risk_flags": [
+        "UNKNOWN_ORDER_ID"
+      ],
+      "issues": [
+        "Order 'ORD-1234' not found in system."
+      ],
+      "escalated": true,
+      "latency_ms": 1
+    },
+    {
+      "ticket_id": "TKT-0079",
+      "intent": "refund_request",
+      "order_id": null,
+      "order_facts_ok": false,
+      "policy_compliant": true,
+      "risk_flags": [
+        "MISSING_ORDER_ID",
+        "HIGH_RISK_INTENT"
+      ],
+      "issues": [
+        "No order ID provided; cannot verify order facts."
+      ],
+      "escalated": true,
+      "latency_ms": 1
+    },
+    {
+      "ticket_id": "TKT-0080",
+      "intent": "damaged_item",
+      "order_id": "ORD-1007",
+      "order_facts_ok": true,
+      "policy_compliant": true,
+      "risk_flags": [],
+      "issues": [],
+      "escalated": false,
+      "latency_ms": 1
+    },
+    {
+      "ticket_id": "TKT-0081",
+      "intent": "delivery_inquiry",
+      "order_id": null,
+      "order_facts_ok": false,
+      "policy_compliant": true,
+      "risk_flags": [
+        "MISSING_ORDER_ID"
+      ],
+      "issues": [
+        "No order ID provided; cannot verify order facts."
+      ],
+      "escalated": true,
+      "latency_ms": 1
+    },
+    {
+      "ticket_id": "TKT-0082",
+      "intent": "refund_request",
+      "order_id": "ORD-1001",
+      "order_facts_ok": true,
+      "policy_compliant": true,
+      "risk_flags": [
+        "HIGH_RISK_INTENT"
+      ],
+      "issues": [],
+      "escalated": true,
+      "latency_ms": 1
+    },
+    {
+      "ticket_id": "TKT-0083",
+      "intent": "delivery_inquiry",
+      "order_id": "ORD-1002",
+      "order_facts_ok": true,
+      "policy_compliant": true,
+      "risk_flags": [],
+      "issues": [],
+      "escalated": false,
+      "latency_ms": 1
+    },
+    {
+      "ticket_id": "TKT-0084",
+      "intent": "refund_request",
+      "order_id": null,
+      "order_facts_ok": false,
+      "policy_compliant": true,
+      "risk_flags": [
+        "MISSING_ORDER_ID",
+        "HIGH_RISK_INTENT"
+      ],
+      "issues": [
+        "No order ID provided; cannot verify order facts."
+      ],
+      "escalated": true,
+      "latency_ms": 1
+    },
+    {
+      "ticket_id": "TKT-0085",
+      "intent": "delivery_inquiry",
+      "order_id": "ORD-1001",
+      "order_facts_ok": true,
+      "policy_compliant": true,
+      "risk_flags": [],
+      "issues": [],
+      "escalated": false,
+      "latency_ms": 1
+    },
+    {
+      "ticket_id": "TKT-0086",
+      "intent": "refund_request",
+      "order_id": "ORD-1012",
+      "order_facts_ok": true,
+      "policy_compliant": true,
+      "risk_flags": [
+        "HIGH_RISK_INTENT"
+      ],
+      "issues": [],
+      "escalated": true,
+      "latency_ms": 1
+    },
+    {
+      "ticket_id": "TKT-0087",
+      "intent": "product_inquiry",
+      "order_id": "ORD-1005",
+      "order_facts_ok": true,
+      "policy_compliant": true,
+      "risk_flags": [],
+      "issues": [],
+      "escalated": false,
+      "latency_ms": 2
+    },
+    {
+      "ticket_id": "TKT-0088",
+      "intent": "product_inquiry",
+      "order_id": "ORD-1001",
+      "order_facts_ok": true,
+      "policy_compliant": true,
+      "risk_flags": [],
+      "issues": [],
+      "escalated": false,
+      "latency_ms": 1
+    },
+    {
+      "ticket_id": "TKT-0089",
+      "intent": "product_inquiry",
+      "order_id": "ORD-1011",
+      "order_facts_ok": true,
+      "policy_compliant": true,
+      "risk_flags": [],
+      "issues": [],
+      "escalated": false,
+      "latency_ms": 1
+    },
+    {
+      "ticket_id": "TKT-0090",
+      "intent": "product_inquiry",
+      "order_id": "ORD-1018",
+      "order_facts_ok": true,
+      "policy_compliant": true,
+      "risk_flags": [],
+      "issues": [],
+      "escalated": false,
+      "latency_ms": 1
+    },
+    {
+      "ticket_id": "TKT-0091",
+      "intent": "complaint_escalation",
+      "order_id": "ORD-1007",
+      "order_facts_ok": true,
+      "policy_compliant": true,
+      "risk_flags": [
+        "HIGH_RISK_INTENT"
+      ],
+      "issues": [],
+      "escalated": true,
+      "latency_ms": 1
+    },
+    {
+      "ticket_id": "TKT-0092",
+      "intent": "refund_request",
+      "order_id": "ORD-1005",
+      "order_facts_ok": true,
+      "policy_compliant": false,
+      "risk_flags": [
+        "ALREADY_REFUNDED",
+        "HIGH_RISK_INTENT"
+      ],
+      "issues": [
+        "A full refund has already been issued for this order."
+      ],
+      "escalated": true,
+      "latency_ms": 1
+    },
+    {
+      "ticket_id": "TKT-0093",
+      "intent": "complaint_escalation",
+      "order_id": "ORD-1020",
+      "order_facts_ok": true,
+      "policy_compliant": true,
+      "risk_flags": [
+        "HIGH_RISK_INTENT"
+      ],
+      "issues": [],
+      "escalated": true,
+      "latency_ms": 1
+    },
+    {
+      "ticket_id": "TKT-0094",
+      "intent": "complaint_escalation",
+      "order_id": "ORD-1018",
+      "order_facts_ok": true,
+      "policy_compliant": true,
+      "risk_flags": [
+        "HIGH_RISK_INTENT"
+      ],
+      "issues": [],
+      "escalated": true,
+      "latency_ms": 1
+    },
+    {
+      "ticket_id": "TKT-0095",
+      "intent": "policy_question",
+      "order_id": "ORD-1015",
+      "order_facts_ok": true,
+      "policy_compliant": true,
+      "risk_flags": [],
+      "issues": [],
+      "escalated": false,
+      "latency_ms": 1
+    },
+    {
+      "ticket_id": "TKT-0096",
+      "intent": "return_request",
+      "order_id": "ORD-1008",
+      "order_facts_ok": true,
+      "policy_compliant": true,
+      "risk_flags": [],
+      "issues": [],
+      "escalated": false,
+      "latency_ms": 2
+    },
+    {
+      "ticket_id": "TKT-0097",
+      "intent": "order_cancellation",
+      "order_id": "ORD-1017",
+      "order_facts_ok": true,
+      "policy_compliant": true,
+      "risk_flags": [],
+      "issues": [],
+      "escalated": false,
+      "latency_ms": 1
+    },
+    {
+      "ticket_id": "TKT-0098",
+      "intent": "complaint_escalation",
+      "order_id": "ORD-1003",
+      "order_facts_ok": true,
+      "policy_compliant": true,
+      "risk_flags": [
+        "HIGH_RISK_INTENT"
+      ],
+      "issues": [],
+      "escalated": true,
+      "latency_ms": 1
+    },
+    {
+      "ticket_id": "TKT-0099",
+      "intent": "complaint",
+      "order_id": "ORD-1001",
+      "order_facts_ok": true,
+      "policy_compliant": true,
+      "risk_flags": [],
+      "issues": [],
+      "escalated": false,
+      "latency_ms": 1
+    },
+    {
+      "ticket_id": "TKT-0100",
+      "intent": "delivery_inquiry",
+      "order_id": "ORD-1014",
+      "order_facts_ok": true,
+      "policy_compliant": true,
+      "risk_flags": [],
+      "issues": [],
+      "escalated": false,
+      "latency_ms": 1
+    }
+  ]
+}
