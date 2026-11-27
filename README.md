@@ -6,15 +6,15 @@ A deterministic-first, LLM-augmented support triage and automated response engin
 
 ## Demo Video
 
-> 📹 **Video Demonstration**: The workflow video is saved at [`assets/Ecommerce_workflow_Video_.mp4`](assets/Ecommerce_workflow_Video_.mp4).
-> 
-> * **Local Playback**: To watch locally, run:
+> 📹 **Workflow Demonstration Video**:
+>
+> [![Watch Demo Video](https://img.shields.io/badge/▶%20Watch%20Workflow%20Demo-Ecommerce__workflow__Video_.mp4-2ea44f?style=for-the-badge&logo=github)](https://github.com/ak7aryankuma/E-commerce-Automation/raw/main/assets/Ecommerce_workflow_Video_.mp4)
+>
+> * 🌐 **Stream in Browser**: [Direct Video Stream (MP4)](https://github.com/ak7aryankuma/E-commerce-Automation/raw/main/assets/Ecommerce_workflow_Video_.mp4) *(bypasses GitHub blob limits)*
+> * 💻 **Local Playback**:
 >   ```powershell
 >   Start-Process "assets\Ecommerce_workflow_Video_.mp4"
 >   ```
-> * **On GitHub**: When viewing on GitHub.com, the video can be streamed directly via the player below or hosted via GitHub Releases/User-Attachments.
-
-<video src="assets/Ecommerce_workflow_Video_.mp4" controls width="100%"></video>
 
 ---
 
